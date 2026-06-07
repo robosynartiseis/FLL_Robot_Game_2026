@@ -26,7 +26,7 @@ async def Run_Mission():
     await Move_Caliper("left", 500, 700, 150)
     await Straight(200, Stop.BRAKE)
     # 04 : Και το ρομπότ πέρνει το artifact
-    await Move_Caliper("right", 500, 700, 170)
+    await Move_Caliper("right", 500, 700, 200, False)
     await Move_Caliper("left", 500, 700, 150)
     await Straight(-100, Stop.BRAKE)
     drive_base.settings(turn_rate=325)
@@ -36,7 +36,7 @@ async def Run_Mission():
     await Move_Caliper("left", 1000, 1000, 200)
     await Straight(75, Stop.BRAKE)
     # 13 : Το ρομπότ κατεβάζει την δαγκάνα του και σηκώνει την ουρά του statue
-    await Move_Caliper("right", 2000, 1000, 250)
+    await Move_Caliper("right", 2000, 1000, 250, False)
     Initialise_Acceleration_And_Speed()
     await Turn(-25)
     await Arc(350, -90, Stop.NONE)
